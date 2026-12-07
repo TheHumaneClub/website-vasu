@@ -25,127 +25,13 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Inter:wght@900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "Organization",
-        "@id": "https://humane.club/#org",
-        "name": "The Humane Club",
-        "url": "https://humane.club/",
-        "email": "the@humane.club"
-      },
-      {
-        "@type": "WebSite",
-        "@id": "https://vasu.app/#website",
-        "name": "Vasu",
-        "url": "https://vasu.app/",
-        "publisher": { "@id": "https://humane.club/#org" }
-      },
-      {
-        "@type": "SoftwareApplication",
-        "@id": "https://vasu.app/#app",
-        "name": "Vasu",
-        "alternateName": "Vasu Video Editor",
-        "applicationCategory": "MultimediaApplication",
-        "applicationSubCategory": "Text-Based Video Editor",
-        "operatingSystem": "macOS 14+ (Apple Silicon)",
-        "softwareRequirements": "Apple Silicon Mac (M1 or newer) running macOS 14 or later",
-        "description": "Local-first, dialogue-driven video editor for writers, podcasts, interviews, talking heads, and talks. Edit video by reading and cutting the transcript while your original recordings stay untouched on your Mac.",
-        "inLanguage": ["en", "hi", "ta", "te", "kn", "ml", "mr", "gu", "bn", "pa"],
-        "url": "https://vasu.app/",
-        "screenshot": "https://vasu.app/demo.jpg",
-        "publisher": { "@id": "https://humane.club/#org" },
-        "featureList": [
-          "Local transcription in English and nine Indian languages",
-          "Automatic speaker labeling and transcript-based ripple cutting",
-          "Automatic detection of silences, fillers, stutters, and retakes",
-          "Broadcast-grade non-destructive audio repair and loudness normalization",
-          "Editable timeline handover via FCPXML, Adobe Premiere Pro XML, OTIO, and CMX 3600 EDL",
-          "Direct MP4 export with speaker-labeled SRT, VTT, and TTML captions",
-          "Zero video uploads with local Apple Silicon processing"
-        ]
-      },
-      {
-        "@type": "HowTo",
-        "name": "How to edit dialogue video by reading the transcript in Vasu",
-        "description": "Turn a raw podcast, interview, or talking-head video into a tight cut in three steps on your Mac.",
-        "step": [
-          {
-            "@type": "HowToStep",
-            "position": 1,
-            "name": "Drop in a video",
-            "text": "Vasu transcribes English and nine Indian languages locally, labels speakers, and marks silences, fillers, and retakes automatically."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 2,
-            "name": "Edit the transcript",
-            "text": "Select any line and cut it—the video follows immediately while your original file stays untouched."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 3,
-            "name": "Publish or send to your video editor",
-            "text": "Export a ready-to-upload MP4 with captions and balanced audio, or hand over an editable timeline to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve."
-          }
-        ]
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "How is Vasu different from Descript or Recut?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Unlike cloud-first editors such as Descript, Vasu never uploads multi-gigabyte video files and runs natively on Apple Silicon Macs without browser lag. Unlike silence-only cutters such as Recut, Vasu edits by transcript in English and nine Indian languages, repairs audio non-destructively, and hands off editable broadcast timelines with clip handles and markers."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Can Vasu hand off editable timelines to Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Vasu exports Adobe Premiere Pro XML, FCPXML, OpenTimelineIO (OTIO), CMX 3600 EDL, and CSV cue sheets with source timecodes, configurable clip handles (0.5s to 3s), markers, Apple ProRes 422 HQ masters, and separated 48 kHz / 24-bit WAV dialogue and M&E stems."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Vasu upload raw video files to the cloud?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "No. Vasu runs locally on Apple Silicon Macs by default with local transcription and deterministic audio/video processing. Your original recordings stay on your Mac and are never overwritten."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What audio and broadcast standards does Vasu support?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Vasu uses an offline-to-online proxy-to-master workflow (fast 480p hardware preview proxy during editing, direct zero-generation-loss conform from untouched camera originals on export) with low-footprint working audio and automatic scratch cleanup, plus non-destructive stem separation, DeHummer, Hard Limiter, Highpass Filter, Click Remover, DeEsser, Plosive Repair, Auto-Ducking, per-preset loudness normalization (-14 / -16 LUFS), and optional EBU R128 (-23 LUFS) or ATSC A/85 (-24 LKFS) broadcast loudness."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "Does Vasu support English and Indian languages?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Yes. Vasu supports English and nine Indian languages natively, including multilingual conversations with speaker separation and automatic speaker-labeled SRT, VTT, TTML, and embedded captions."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "What are the system requirements for Vasu?",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "Vasu requires an Apple Silicon Mac (M1 or newer) running macOS 14 (Sonoma) or later."
-            }
-          }
-        ]
-      }
-    ]
-  }
+  {"@context":"https://schema.org","@graph":[
+    {"@type":"Organization","@id":"https://humane.club/#org","name":"The Humane Club","url":"https://humane.club/","email":"the@humane.club"},
+    {"@type":"WebSite","@id":"https://vasu.app/#website","name":"Vasu","url":"https://vasu.app/","publisher":{"@id":"https://humane.club/#org"}},
+    {"@type":"SoftwareApplication","@id":"https://vasu.app/#app","name":"Vasu","alternateName":"Vasu Video Editor","applicationCategory":"MultimediaApplication","applicationSubCategory":"Text-Based Video Editor","operatingSystem":"macOS 14+ (Apple Silicon)","softwareRequirements":"Apple Silicon Mac (M1 or newer) running macOS 14 or later","description":"Local-first, dialogue-driven video editor for writers, podcasts, interviews, talking heads, and talks. Edit video by reading and cutting the transcript while your original recordings stay untouched on your Mac.","inLanguage":["en","hi","ta","te","kn","ml","mr","gu","bn","pa"],"url":"https://vasu.app/","screenshot":"https://vasu.app/demo.jpg","publisher":{"@id":"https://humane.club/#org"},"featureList":["Local transcription in English and nine Indian languages","Automatic speaker labeling and transcript-based ripple cutting","Automatic detection of silences, fillers, stutters, and retakes","Broadcast-grade non-destructive audio repair and loudness normalization","Automatic Show Packaging with logos, pre-roll, end-roll, speaker lower thirds, burned-in captions, and platform safe zones","One-click multi-platform delivery (YouTube 16:9, Reels and Shorts 9:16, Social Feed 4:5, and Clean Master)","Editable timeline handover via FCPXML, Adobe Premiere Pro XML, OTIO, and CMX 3600 EDL","Direct MP4 export with speaker-labeled SRT, VTT, and TTML captions","Zero video uploads with local Apple Silicon processing"]},
+    {"@type":"HowTo","name":"How to edit dialogue video by reading the transcript in Vasu","description":"Turn a raw podcast, interview, or talking-head video into a tight cut in three steps on your Mac.","step":[{"@type":"HowToStep","position":1,"name":"Drop in a video","text":"Vasu transcribes English and nine Indian languages locally, labels speakers, and marks silences, fillers, and retakes automatically."},{"@type":"HowToStep","position":2,"name":"Edit the transcript","text":"Select any line and cut it—the video follows immediately while your original file stays untouched."},{"@type":"HowToStep","position":3,"name":"Package and publish—or send to your video editor","text":"Wrap automatically with your show's logo, pre-roll, end-roll, lower thirds, and captions inside YouTube, Reels, and Shorts safe zones, export a Clean Master, or hand over an editable timeline to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve."}]},
+    {"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is Vasu different from Descript, Eddie AI, Gling, OpusClip, or Recut?","acceptedAnswer":{"@type":"Answer","text":"Unlike cloud-first editors such as Descript, Riverside, Gling, or OpusClip, Vasu never uploads multi-gigabyte video files, has no cloud render queues or per-minute upload limits, and works offline on Apple Silicon Macs. Unlike prompt-driven AI editors such as Eddie AI, Ponder, or PilotCut, you do not have to write chat prompts to describe your pacing or layout—you edit normally and Vasu learns your show's recipe. Unlike rough-cut-only utilities such as Recut or TimeBolt, Vasu goes all the way from transcript cuts in English and nine Indian languages and studio audio repair to automatic Show Packaging—logos, bumpers, speaker lower thirds, burned-in captions, safe zones, and 16:9 to 9:16 multi-platform exports—while still handing off editable timelines to Final Cut Pro, Premiere Pro, and DaVinci Resolve."}},{"@type":"Question","name":"Can Vasu hand off editable timelines to Adobe Premiere Pro, DaVinci Resolve, and Final Cut Pro?","acceptedAnswer":{"@type":"Answer","text":"Yes. Vasu exports Adobe Premiere Pro XML, FCPXML, OpenTimelineIO (OTIO), CMX 3600 EDL, and CSV cue sheets with source timecodes, configurable clip handles (0.5s to 3s), markers, Apple ProRes 422 HQ masters, and separated 48 kHz / 24-bit WAV dialogue and M&E stems."}},{"@type":"Question","name":"Does Vasu upload raw video files to the cloud?","acceptedAnswer":{"@type":"Answer","text":"No. Vasu runs locally on Apple Silicon Macs by default with local transcription and deterministic audio/video processing. Your original recordings stay on your Mac and are never overwritten."}},{"@type":"Question","name":"What audio and broadcast standards does Vasu support?","acceptedAnswer":{"@type":"Answer","text":"Vasu uses an offline-to-online proxy-to-master workflow (fast 480p hardware preview proxy during editing, direct zero-generation-loss conform from untouched camera originals on export) with low-footprint working audio and automatic scratch cleanup, plus non-destructive stem separation, DeHummer, Hard Limiter, Highpass Filter, Click Remover, DeEsser, Plosive Repair, Auto-Ducking, per-preset loudness normalization (-14 / -16 LUFS), and optional EBU R128 (-23 LUFS) or ATSC A/85 (-24 LKFS) broadcast loudness."}},{"@type":"Question","name":"Does Vasu support English and Indian languages?","acceptedAnswer":{"@type":"Answer","text":"Yes. Vasu supports English and nine Indian languages natively, including multilingual conversations with speaker separation and automatic speaker-labeled SRT, VTT, TTML, and embedded captions."}},{"@type":"Question","name":"Can Vasu package finished videos with logos, lower thirds, pre-roll, and safe zones?","acceptedAnswer":{"@type":"Answer","text":"Yes. Set your show's logo, pre-roll, end-roll, and look once per project. Vasu applies speaker lower thirds from your remembered Show Cast, burned-in English and Indian-language captions that never collide with lower thirds, and safe-zone framing for YouTube, Broadcast, and Reels and Shorts—plus a one-click Clean Master or editable NLE tracks."}},{"@type":"Question","name":"What are the system requirements for Vasu?","acceptedAnswer":{"@type":"Answer","text":"Vasu requires an Apple Silicon Mac (M1 or newer) running macOS 14 (Sonoma) or later."}}]}
+  ]}
   </script>
   <script>
     (function () {
@@ -159,10 +45,16 @@
   <div class="vasu-stage">
     <div class="vasu-first-fold-viewport">
       <header class="vasu-top-bar">
-        <a class="vasu-top-brand" href="/index.html" aria-label="Vasu Home">
-          <img src="/logos/logo.png" alt="" width="34" height="34" />
-          <span>Vasu</span>
-        </a>
+        <div class="vasu-top-left">
+          <a class="vasu-top-brand" href="/" aria-label="Vasu Home">
+            <img src="/logos/logo.png" alt="" width="34" height="34" />
+            <span>Vasu</span>
+          </a>
+          <nav class="vasu-top-nav" aria-label="Main navigation">
+            <a href="/features">Features</a>
+          <a href="/why-us">Why Us</a>
+          </nav>
+        </div>
         <div class="vasu-top-cta" id="download">
           <a class="vasu-download-btn vasu-download-btn-sm" href="#download" aria-label="Download for Mac">
             <span>Download for Mac</span>
@@ -198,8 +90,8 @@
 
       <span class="tb-coming-pill">Coming soon</span>
       <h2 class="vasu-faq-heading" id="vasu-learns">Every video takes less work than the last.</h2>
-      <p class="vasu-faq-sub">Vasu learns like a child. Watches what you repeat. Does it herself.</p>
-      <div class="tb-learn-card" role="region" aria-label="How Vasu learns across your videos">
+      <p class="vasu-faq-sub">Drudgery edits, not craft. No chat prompts or rebuilding templates—Vasu watches what you cut, clean, and package, and handles more of the grunt work every episode.</p>
+      <div class="tb-learn-card" role="region" aria-label="How Vasu learns your drudgery edits across videos">
         <div class="tb-learn-row">
           <span class="tb-learn-ep">Video 1</span>
           <div class="tb-learn-track" aria-hidden="true">
@@ -225,8 +117,8 @@
           <span class="tb-learn-stat"><strong>96%</strong> Vasu</span>
         </div>
         <div class="tb-learn-legend">
-          <span><i class="is-vasu"></i> Done by Vasu</span>
-          <span><i class="is-you"></i> Your manual edits</span>
+          <span><i class="is-vasu"></i> Drudgery edits by Vasu</span>
+          <span><i class="is-you"></i> Remaining manual cleanup</span>
         </div>
       </div>
       <div class="tb-learn-levels">
@@ -250,17 +142,17 @@
       <div class="vasu-wallet-grid">
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            <mark class="vasu-wallet-mark">Zero video uploads.</mark> Raw projects run into gigabytes, slow and costly to upload. Vasu processes footage locally on your Mac.
+            <mark class="vasu-wallet-mark">Zero video uploads. Works offline.</mark> Raw projects run into gigabytes—slow to upload and billed by the minute in cloud editors. Vasu processes footage locally on your Mac with no upload queues.
           </p>
         </div>
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            <mark class="vasu-wallet-mark">AI only where it counts.</mark> Once Vasu learns your editing preferences, routine cuts run locally on your rules, not on paid tokens.
+            <mark class="vasu-wallet-mark">One tool, not three.</mark> Cut by transcript, repair audio, wrap with logos, lower thirds, and captions, and export 16:9 and 9:16 in one place—instead of bouncing between a rough-cutter, a caption app, and an NLE.
           </p>
         </div>
         <div class="vasu-wallet-item">
           <p class="vasu-wallet-quote">
-            <mark class="vasu-wallet-mark">Transparent costs, no surprise bills.</mark> Every job shows its exact cost and token usage up front, with built-in spending limits.
+            <mark class="vasu-wallet-mark">Transparent costs, no surprise bills.</mark> Routine cuts and packaging run locally on your rules, not on paid tokens. Every job shows its exact cost up front, with built-in spending limits.
           </p>
         </div>
       </div>
@@ -269,9 +161,21 @@
 
       <h2 class="vasu-faq-heading" id="why-us">Built to broadcast standards.</h2>
       <p class="vasu-faq-sub">Simple for your first cut. Exact enough for your post-production team.
-      Camera-original conform · EBU R128 &amp; ATSC A/85 · ProRes 422 HQ · 10-bit HDR · FCPXML, Premiere XML &amp; OTIO · Frame-accurate sync.</p>
+      Camera-original conform · Show Packaging &amp; safe zones · EBU R128 &amp; ATSC A/85 · ProRes 422 HQ · 10-bit HDR · FCPXML, Premiere XML &amp; OTIO · <a href="/features/package">Show Packaging →</a> · <a href="/features/publish-yourself">Publish Yourself →</a> · <a href="/features/pro-handover">Pro Handover →</a> · <a href="/human-vs-ai">Human vs. AI →</a></p>
       <section class="vasu-paper-card vasu-faq-card">
         <div class="vasu-faq-list">
+          <details class="vasu-faq-item" name="vasu-editor-faq" id="why-us-packaging">
+            <summary>Show packaging, safe zones, lower thirds, and multi-platform export</summary>
+            <div class="vasu-faq-body">
+              <p>You already did the hard part—getting the conversation right. Set your show's package once per project; everything is optional, and every episode wraps itself without prompting, dragging boxes, or opening a second editor.</p>
+              <ul class="vasu-checklist">
+                <li><strong>Logos &amp; Bumpers:</strong> Publication and show logos with automatic legibility over bright or dark shots, plus pre-roll and end-roll clips auto-conformed for frame rate, resolution, HDR/SDR color, and loudness—with caption and chapter timestamps shifted automatically.</li>
+                <li><strong>Lower Thirds the Moment Someone Speaks:</strong> Three curated publication looks (Editorial, Broadcast Desk, Minimal) with brand color pulled from your logo, smart speaking-turn timing, and remembered Show Cast across episodes in English and nine Indian languages.</li>
+                <li><strong>Zero-Collision Captions &amp; Newsroom Guardrails:</strong> Burned-in English and Indic active-word captions that step cleanly above active lower thirds, one-line footage credits, datelines, paid-partnership disclosures, and owner-locked Team Brand Kits.</li>
+                <li><strong>One Wide Recording, Every Platform:</strong> Export YouTube (16:9), Broadcast (16:9), Reels &amp; Shorts (9:16 via Blurred Fit or Active-Speaker Reframe), Social Feed (4:5), or a textless Clean Master in one batch—or hand over editable graphics tracks in FCPXML, Premiere XML, and OTIO.</li>
+              </ul>
+            </div>
+          </details>
           <details class="vasu-faq-item" name="vasu-editor-faq" id="why-us-audio">
             <summary>Broadcast-grade audio cleanup</summary>
             <div class="vasu-faq-body">
@@ -450,7 +354,46 @@
       </div>
 
       <footer class="vasu-site-footer">
-        <p>Built in India by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a> · <a href="https://humane.club/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://humane.club/terms-and-conditions/" target="_blank" rel="noopener">Terms</a></p>
+        <div class="vasu-footer-grid" aria-label="Site directory">
+          <div class="vasu-footer-col">
+            <h3>Features</h3>
+            <ul>
+              <li><a href="/features">All Features</a></li>
+              <li><a href="/features/read-n-cut">Read &amp; Cut</a></li>
+              <li><a href="/features/package">Show Packaging</a></li>
+              <li><a href="/features/publish-yourself">Publish Yourself</a> · <a href="/features/pro-handover">Pro Handover</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Who It's For</h3>
+            <ul>
+              <li><a href="/who">Who &amp; When Not Us</a></li>
+              <li><a href="/who/solo-creators">Solo Creators</a></li>
+              <li><a href="/who/small-teams">Small Teams</a></li>
+              <li><a href="/who/publications">Publications</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Human vs. AI</h3>
+            <ul>
+              <li><a href="/human-vs-ai">Overview</a> · <a href="/human-vs-ai#expert">Domain Expert</a></li>
+              <li><a href="/human-vs-ai#anchor">Anchor</a> · <a href="/human-vs-ai#producer">Producer</a></li>
+              <li><a href="/human-vs-ai#video-editor">Video Editor</a> · <a href="/human-vs-ai#distribution">Distribution</a></li>
+              <li><a href="/human-vs-ai#camera-technician">Camera &amp; Audio Tech</a> · <a href="/human-vs-ai#designer">Designer</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Vasu</h3>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/why-us">Why Us</a></li>
+              <li><a href="/#download">Download for Mac</a></li>
+              <li><a href="mailto:the@humane.club">the@humane.club</a></li>
+              <li><a href="https://humane.club/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://humane.club/terms-and-conditions/" target="_blank" rel="noopener">Terms</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="vasu-footer-meta">Built in India by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a></p>
       </footer>
 
     </main>

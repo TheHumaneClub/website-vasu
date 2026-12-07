@@ -1,5 +1,6 @@
 import './styles/vasu.css';
 import './styles/spatial.css';
+import './styles/navFooter.css';
 
 const VERT_SRC = `
 attribute vec2 aPos;

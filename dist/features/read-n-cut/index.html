@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/logos/logo.png" />
+  <link rel="apple-touch-icon" href="/logos/logo.png" />
+  <title>Read &amp; Cut — Text-Based Video Editor &amp; Filler Word Remover | Vasu</title>
+  <meta name="description" content="Edit video by editing words. Remove filler words, dead air, and repeated takes locally on Apple Silicon Macs. Review with four keys, fix caption spellings without touching audio, and label speakers." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://vasu.app/features/read-n-cut" />
+  <link rel="alternate" type="text/plain" title="Vasu LLMs.txt" href="https://vasu.app/llms.txt" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vasu" />
+  <meta property="og:title" content="Read &amp; Cut — Cut the Words. Keep the Craft." />
+  <meta property="og:description" content="Text-based video editing, local filler and silence removal, keyboard-first review, and speaker-labeled captions on Apple Silicon Macs." />
+  <meta property="og:url" content="https://vasu.app/features/read-n-cut" />
+  <meta property="og:image" content="https://vasu.app/demo.jpg" />
+  <meta property="og:image:alt" content="Vasu Read &amp; Cut text-based video editor on Mac showing transcript cuts, filler word detection, and speaker labels" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Read &amp; Cut — Cut the Words. Keep the Craft." />
+  <meta name="twitter:description" content="Cut video like prose. Clear fillers, dead air, and retakes locally on Apple Silicon Macs." />
+  <meta name="twitter:image" content="https://vasu.app/demo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Vasu", "item": "https://vasu.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://vasu.app/features" },
+          { "@type": "ListItem", "position": 3, "name": "Read & Cut", "item": "https://vasu.app/features/read-n-cut" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does Vasu remove filler words and silences without uploading video?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Vasu runs locally on Apple Silicon Macs. It transcribes English and nine Indian languages on your machine, flags filler words, dead air, and repeated takes in the transcript, and lets you review or apply every cut without uploading a single byte of footage."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will cutting silences make my voice sound unnatural or rushed?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Vasu preserves natural breathing room around every cut and blends seams with audio micro-crossfades at speech gaps so your cadence stays human."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I correct a name or spelling in captions without altering the audio?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Editing a word in Vasu updates your SRT, VTT, TTML, and embedded captions everywhere while leaving your recorded audio completely untouched."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Vasu modify my original camera files?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Never. Camera originals stay read-only on your Mac. Every transcript cut is reversible, and final exports or NLE timelines conform directly from your untouched source media."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search).get('hour');
+      var h = p !== null && isFinite(parseFloat(p)) ? ((parseFloat(p) % 24) + 24) % 24 : (new Date().getHours() + new Date().getMinutes() / 60);
+      if (h < 6.0 || h >= 18.75) document.documentElement.classList.add('is-dark-sunlight');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/sunlightBackground-wk9FQnyg.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/sunlightBackground-D1c51mF6.css">
+  <link rel="stylesheet" crossorigin href="/assets/features-jTKS46S5.css">
+</head>
+<body>
+  <div class="vasu-stage">
+    <header class="vasu-top-bar">
+      <div class="vasu-top-left">
+        <a class="vasu-top-brand" href="/" aria-label="Vasu Home">
+          <img src="/logos/logo.png" alt="" width="34" height="34" />
+          <span>Vasu</span>
+        </a>
+        <nav class="vasu-top-nav" aria-label="Main navigation">
+          <a href="/features" aria-current="page">Features</a>
+          <a href="/why-us">Why Us</a>
+        </nav>
+      </div>
+      <a class="vasu-download-btn vasu-download-btn-sm" href="#download" aria-label="Download for Mac">
+        <span>Download for Mac</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+      </a>
+    </header>
+
+    <main class="vf-main">
+      <p class="vf-crumb"><a href="/features">← All Features</a> · Read &amp; Cut</p>
+
+      <section class="vf-hero">
+        <h1>Read &amp; Cut.</h1>
+        <p class="vf-hero-lead">You shouldn't have to wrestle a timeline just to tighten an argument. Edit video the way you think—in words—locally on Apple Silicon Macs.</p>
+        <nav class="vf-toc" aria-label="Read &amp; Cut sections">
+          <a href="#text-based-editing">01 Edit like prose</a>
+          <a href="#remove-filler-words">02 Fillers, pauses &amp; retakes</a>
+          <a href="#keyboard-review">03 Keyboard speed</a>
+          <a href="#captions-and-speakers">04 Captions &amp; speakers</a>
+        </nav>
+      </section>
+
+      <aside class="vf-proof" aria-label="Before and after transcript cut example">
+        <p class="vf-proof-label">First pass on your Mac</p>
+        <p class="vf-proof-script">
+          <del>Hold on, let me start over.</del> <span class="vf-pause-pill">1.8s silence</span>
+          Great editing isn't <del>um,</del> about adding more. <del>It's about—</del> It's about removing everything that gets in the way of the idea.
+        </p>
+        <div class="vf-proof-stats">
+          <span><strong>48:10 → 39:45</strong> tightened</span>
+          <span><strong>140+ rough spots</strong> flagged</span>
+          <span><strong>0 GB</strong> uploaded</span>
+        </div>
+      </aside>
+
+      <section class="vf-beat" id="text-based-editing">
+        <div class="vf-beat-copy">
+          <span class="vf-num">01</span>
+          <h2>Edit video the way you think. In words.</h2>
+          <p>Timelines were invented for film strips. Your ideas live in sentences. Read your recording like a draft, <mark class="vf-mark">cross out what doesn't belong</mark>, and the picture follows.</p>
+          <ul class="vf-points">
+            <li><strong>Zero destruction:</strong> Original camera files stay untouched. Crossed-out lines remain readable, and every decision reverses cleanly.</li>
+            <li><strong>Instant playback:</strong> Hear the tightened rhythm immediately—before you commit to a final render.</li>
+            <li><strong>Invisible joins:</strong> Edit points settle into natural speech gaps with subtle audio crossfades so your voice never clips or jumps.</li>
+          </ul>
+        </div>
+        <figure class="vf-figure">
+          <img src="/cut.jpg" alt="Editing video by crossing out words in the Vasu transcript on Mac" decoding="async" />
+          <figcaption>Cross out a line in the transcript. The video tightens in place.</figcaption>
+        </figure>
+      </section>
+
+      <section class="vf-beat is-flip" id="remove-filler-words">
+        <div class="vf-beat-copy">
+          <span class="vf-num">02</span>
+          <h2>The tedious work, done before you start.</h2>
+          <p>Drop in a recording. Vasu transcribes <mark class="vf-mark">English and nine Indian languages locally</mark>, surfaces every filler, dead pause, and false start, and tells you how much time you'll win back.</p>
+          <ul class="vf-points">
+            <li><strong>Filler words surfaced automatically:</strong> Every <em>um</em>, <em>uh</em>, and verbal stumble is marked for review.</li>
+            <li><strong>Pauses tightened with taste:</strong> Dead air shrinks while natural breaths and human cadence remain intact.</li>
+            <li><strong>Bad takes &amp; doubled words caught:</strong> Restarts, false starts, and accidental word repeats across cuts are flagged so only your sharpest delivery stays.</li>
+          </ul>
+        </div>
+        <figure class="vf-figure">
+          <img src="/demo.jpg" alt="Vasu local transcript highlighting filler words, silences, and repeated takes with time saved" loading="lazy" decoding="async" />
+          <figcaption>Fillers, silences, and retakes—mapped locally with exact time saved.</figcaption>
+        </figure>
+      </section>
+
+      <section class="vf-beat" id="keyboard-review">
+        <div class="vf-beat-copy">
+          <span class="vf-num">03</span>
+          <h2>An hour of footage. Four keys.</h2>
+          <p>The final call is always yours. Tap <kbd>A</kbd> to accept, <kbd>X</kbd> to pass, and <kbd>↑</kbd> <kbd>↓</kbd> to glide through an hour-long episode without reaching for the mouse—or <mark class="vf-mark">apply every open suggestion at once</mark> with Enhance.</p>
+        </div>
+        <figure class="vf-figure">
+          <img src="/reject-predicted-edits.jpg" alt="Reviewing predicted filler and silence cuts with keyboard shortcuts in Vasu" loading="lazy" decoding="async" />
+          <figcaption>Keyboard-first review: A to accept, X to pass, arrows to move.</figcaption>
+        </figure>
+      </section>
+
+      <section class="vf-beat vf-beat-wide" id="captions-and-speakers">
+        <div class="vf-beat-copy">
+          <span class="vf-num">04</span>
+          <h2>Perfect captions. Clear speakers. Untouched audio.</h2>
+          <p>Names and technical terms matter. Fix a spelling once in Vasu—<mark class="vf-mark">your voice recording never changes</mark>, and every SRT, VTT, TTML, embedded, and burned-in caption updates cleanly to the post-cut timing. Add a speaker's name, role, and location once; Vasu remembers your Show Cast and triggers their lower third automatically—alongside subtle script signals for your show's pre-roll and end-roll.</p>
+        </div>
+        <div class="vf-pair">
+          <figure class="vf-figure">
+            <img src="/fix-spelling.jpg" alt="Correcting a word spelling in Vasu so captions are accurate while audio stays untouched" loading="lazy" decoding="async" />
+            <figcaption>Fix a word once. Every caption format stays in sync.</figcaption>
+          </figure>
+          <figure class="vf-figure">
+            <img src="/name-speakers.jpg" alt="Naming speakers and reassigning dialogue lines in Vasu" loading="lazy" decoding="async" />
+            <figcaption>Speaker attribution that powers captions, Show Cast, and lower thirds.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="vf-beat vf-beat-wide" id="next-package">
+        <div class="vf-next-bar">
+          <p><strong>Done with the rough cut?</strong> Skip opening a second editor. Wrap every episode automatically with your show's logo, pre-roll, end-roll, speaker lower thirds, and zero-collision captions inside platform safe zones.</p>
+          <a class="vasu-download-btn vasu-download-btn-sm" href="/features/package">Next: Show Packaging →</a>
+        </div>
+      </section>
+
+      <section class="vf-beat vf-beat-wide" id="read-n-cut-faq">
+        <div class="vf-beat-copy" style="margin-bottom: 18px;">
+          <span class="vf-num">FAQ</span>
+          <h2>Straight answers.</h2>
+        </div>
+        <div class="vasu-paper-card vasu-faq-card">
+          <div class="vasu-faq-list">
+            <details class="vasu-faq-item" name="vasu-rnc-faq">
+              <summary>How does Vasu remove filler words and silences without uploading video?</summary>
+              <div class="vasu-faq-body">
+                <p>Vasu runs locally on Apple Silicon Macs. It transcribes English and nine Indian languages on your machine, flags filler words, dead air, and repeated takes in the transcript, and lets you review or apply every cut without uploading a single byte of footage.</p>
+              </div>
+            </details>
+            <details class="vasu-faq-item" name="vasu-rnc-faq">
+              <summary>Will cutting silences make my voice sound unnatural or rushed?</summary>
+              <div class="vasu-faq-body">
+                <p>No. Vasu preserves natural breathing room around every cut and blends seams with audio micro-crossfades at speech gaps so your cadence stays human.</p>
+              </div>
+            </details>
+            <details class="vasu-faq-item" name="vasu-rnc-faq">
+              <summary>Can I correct a name or spelling in captions without altering the audio?</summary>
+              <div class="vasu-faq-body">
+                <p>Yes. Editing a word in Vasu updates your SRT, VTT, TTML, and embedded captions everywhere while leaving your recorded audio completely untouched.</p>
+              </div>
+            </details>
+            <details class="vasu-faq-item" name="vasu-rnc-faq">
+              <summary>Does Vasu modify my original camera files?</summary>
+              <div class="vasu-faq-body">
+                <p>Never. Camera originals stay read-only on your Mac. Every transcript cut is reversible, and final exports or NLE timelines conform directly from your untouched source media.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <div class="vasu-download-cta-wrap" id="download">
+        <a class="vasu-download-btn" href="#download" aria-label="Download Vasu for Mac">
+          <span>Download for Mac </span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+        </a>
+        <p class="vasu-download-note">Apple Silicon Macs, macOS 14+. Your video files never leave your Mac.</p>
+      </div>
+
+      <footer class="vasu-site-footer">
+        <div class="vasu-footer-grid" aria-label="Site directory">
+          <div class="vasu-footer-col">
+            <h3>Features</h3>
+            <ul>
+              <li><a href="/features">All Features</a></li>
+              <li><a href="/features/read-n-cut">Read &amp; Cut</a></li>
+              <li><a href="/features/package">Show Packaging</a></li>
+              <li><a href="/features/publish-yourself">Publish Yourself</a> · <a href="/features/pro-handover">Pro Handover</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Who It's For</h3>
+            <ul>
+              <li><a href="/who">Who &amp; When Not Us</a></li>
+              <li><a href="/who/solo-creators">Solo Creators</a></li>
+              <li><a href="/who/small-teams">Small Teams</a></li>
+              <li><a href="/who/publications">Publications</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Human vs. AI</h3>
+            <ul>
+              <li><a href="/human-vs-ai">Overview</a> · <a href="/human-vs-ai#expert">Domain Expert</a></li>
+              <li><a href="/human-vs-ai#anchor">Anchor</a> · <a href="/human-vs-ai#producer">Producer</a></li>
+              <li><a href="/human-vs-ai#video-editor">Video Editor</a> · <a href="/human-vs-ai#distribution">Distribution</a></li>
+              <li><a href="/human-vs-ai#camera-technician">Camera &amp; Audio Tech</a> · <a href="/human-vs-ai#designer">Designer</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Vasu</h3>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/why-us">Why Us</a></li>
+              <li><a href="/#download">Download for Mac</a></li>
+              <li><a href="mailto:the@humane.club">the@humane.club</a></li>
+              <li><a href="https://humane.club/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://humane.club/terms-and-conditions/" target="_blank" rel="noopener">Terms</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="vasu-footer-meta">Built in India by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a></p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

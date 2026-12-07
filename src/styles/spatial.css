@@ -14,6 +14,13 @@ html, body {
 html.is-dark-sunlight,
 html.is-dark-sunlight body,
 body.is-dark-sunlight {
+  --paper: #050B16;
+  --panel: rgba(14, 24, 42, 0.72);
+  --track: rgba(255, 255, 255, 0.08);
+  --ink: #F4F8FF;
+  --ink-body: #DCE7F5;
+  --muted: #B4C6DF;
+  --line-soft: rgba(168, 212, 255, 0.16);
   background: #050B16 !important;
   color: #F4F8FF !important;
 }
@@ -67,6 +74,11 @@ body.is-dark-sunlight {
   justify-content: space-between;
   gap: 16px;
   margin: 0 auto 12px;
+}
+
+.vasu-stage > .vasu-top-bar {
+  max-width: calc(1180px + 2 * clamp(24px, 4vw, 64px));
+  padding: 20px clamp(24px, 4vw, 64px) 0;
 }
 
 .vasu-top-brand {
@@ -146,6 +158,9 @@ body.is-dark-sunlight {
 @media (max-width: 720px) {
   .vasu-first-fold-viewport {
     padding: 18px 22px 28px !important;
+  }
+  .vasu-stage > .vasu-top-bar {
+    padding: 18px 22px 0;
   }
   .vasu-fold-head {
     width: 100%;
@@ -399,6 +414,10 @@ body.is-dark-sunlight {
 .is-dark-sunlight .vasu-wallet-quote,
 .is-dark-sunlight .vasu-paper-card h3,
 .is-dark-sunlight .vasu-paper-card h4,
+.is-dark-sunlight .vasu-paper-card strong,
+.is-dark-sunlight .vasu-checklist strong,
+.is-dark-sunlight .vasu-essay strong,
+.is-dark-sunlight .vasu-faq-body strong,
 .is-dark-sunlight .vasu-faq-item summary {
   color: #F4F8FF !important;
   text-shadow: none !important;

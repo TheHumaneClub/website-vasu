@@ -1,0 +1,122 @@
+/* Shared top-bar navigation link and organized multi-column site footer */
+.vasu-top-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  min-width: 0;
+}
+
+.vasu-top-nav {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.vasu-top-nav a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 10px;
+  border-radius: 999px;
+  font-size: 14.5px;
+  font-weight: 600;
+  color: #1e293b;
+  text-decoration: none;
+  transition: background 0.14s ease, color 0.14s ease;
+}
+
+.vasu-top-nav a:hover {
+  background: rgba(15, 23, 42, 0.06);
+  color: #091322;
+}
+
+.vasu-top-nav a[aria-current="page"] {
+  background: rgba(15, 23, 42, 0.08);
+  color: #091322;
+}
+
+.is-dark-sunlight .vasu-top-nav a {
+  color: #dce7f5;
+}
+
+.is-dark-sunlight .vasu-top-nav a:hover,
+.is-dark-sunlight .vasu-top-nav a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.11);
+  color: #ffffff;
+}
+
+/* Organized footer directory */
+.vasu-site-footer {
+  text-align: left !important;
+  padding-top: 28px !important;
+}
+
+.vasu-footer-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px 28px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 900px) {
+  .vasu-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.vasu-footer-col h3 {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin: 0 0 10px;
+  opacity: 0.64;
+}
+
+.vasu-footer-col ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 6px;
+}
+
+.vasu-footer-col li {
+  line-height: 1.45;
+}
+
+.vasu-footer-col a {
+  font-size: 13.5px;
+  text-decoration: none;
+  display: inline-block;
+  padding: 2px 0;
+}
+
+.vasu-footer-col a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vasu-footer-meta {
+  padding-top: 16px;
+  border-top: 1px solid rgba(30, 29, 27, 0.1);
+  text-align: center;
+}
+
+.is-dark-sunlight .vasu-footer-meta {
+  border-top-color: rgba(255, 255, 255, 0.12);
+}
+
+@media (max-width: 720px) {
+  .vasu-top-left {
+    gap: 10px;
+  }
+  .vasu-footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+  .vasu-footer-col a {
+    padding: 6px 0;
+  }
+}
