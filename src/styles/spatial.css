@@ -7,7 +7,7 @@
 
 html, body {
   background: #FFFFFF !important;
-  color: #0A192F !important;
+  color: #000000 !important;
   transition: background-color 0.35s ease, color 0.35s ease;
 }
 
@@ -86,7 +86,7 @@ body.is-dark-sunlight {
   align-items: center;
   gap: 10px;
   text-decoration: none;
-  color: #091322;
+  color: #000000;
   font-size: 20px;
   font-weight: 800;
   letter-spacing: -0.025em;

@@ -67,46 +67,6 @@ export function buildThreeBoxShellHtml(): string {
           </div>
         </section>
       </div>
-
-      <div class="tb-arrow" aria-hidden="true"><span>→</span></div>
-
-      <!-- STEP 3: Export (2 standalone sub-cards) -->
-      <div class="tb-col">
-        <p class="tb-col-head">
-          <span class="tb-step-tag">Step 3:</span>
-        </p>
-        <div class="tb-export-stack" data-box="3" aria-label="Step 3: Export options">
-          <div class="tb-export-card">
-            <span class="tb-export-top">
-              <span class="tb-export-title">Publish yourself</span>
-            </span>
-            <span class="tb-export-desc">Tighter videos keep people watching.</span>
-            <span class="tb-export-tags">
-              <span>MP4</span><span>Captions (SRT)</span><span>Balanced audio</span>
-            </span>
-          </div>
-          <div class="tb-export-card">
-            <span class="tb-export-top">
-              <span class="tb-export-title">Send to video editor</span>
-            </span>
-            <span class="tb-export-desc">Hand over an editable sequence. Not just an MP4.</span>
-            <span class="tb-export-tags">
-              <span>FCPXML</span><span>Premiere XML</span><span>OTIO</span><span>Audio stems</span>
-            </span>
-            <span class="tb-nle-row">
-              <span class="tb-nle-item">
-                <img class="tb-nle-ico" src="/logos/final-cut-pro.svg" alt="Final Cut Pro" width="28" height="28" />
-              </span>
-              <span class="tb-nle-item">
-                <img class="tb-nle-ico" src="/logos/premiere-pro.svg" alt="Adobe Premiere Pro" width="28" height="28" />
-              </span>
-              <span class="tb-nle-item">
-                <img class="tb-nle-ico" src="/logos/davinci-resolve.svg" alt="DaVinci Resolve" width="28" height="28" />
-              </span>
-            </span>
-          </div>
-        </div>
-      </div>
     </div>
   `;
 }

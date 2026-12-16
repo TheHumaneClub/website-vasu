@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/logos/logo.png" />
+  <link rel="apple-touch-icon" href="/logos/logo.png" />
+  <title>Vasu Features — Text-Based Video Editor &amp; Filler Word Remover for Mac</title>
+  <meta name="description" content="Cut video by editing words. Remove filler words, dead air, and bad takes locally on Apple Silicon Macs. Fix caption spellings, label speakers, clean audio, and hand off lossless timelines to Final Cut Pro, Premiere Pro, and DaVinci Resolve." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://vasu.app/features" />
+  <link rel="alternate" type="text/plain" title="Vasu LLMs.txt" href="https://vasu.app/llms.txt" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vasu" />
+  <meta property="og:title" content="Vasu Features — Cut the Words. Keep the Craft." />
+  <meta property="og:description" content="Text-based video editing, local filler and silence removal, speaker-labeled captions, studio-clean audio, and lossless NLE timelines on Apple Silicon Macs." />
+  <meta property="og:url" content="https://vasu.app/features" />
+  <meta property="og:image" content="https://vasu.app/demo.jpg" />
+  <meta property="og:image:alt" content="Vasu text-based video editor on Mac showing transcript cuts, filler word detection, and speaker labels" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Vasu Features — Cut the Words. Keep the Craft." />
+  <meta name="twitter:description" content="Cut video like prose. Clear fillers, dead air, and retakes locally on Apple Silicon Macs." />
+  <meta name="twitter:image" content="https://vasu.app/demo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/features.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Vasu", "item": "https://vasu.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://vasu.app/features" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can Vasu add my show logo, pre-roll, end-roll, and speaker lower thirds automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Configure your show package once per project—logo, optional show logo, pre-roll, end-roll, and one of three publication looks. Every new episode wraps itself automatically inside YouTube, Broadcast, or Reels and Shorts safe zones, with remembered Show Cast lower thirds, burned-in English and Indic captions, and a one-click Clean Master option."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I hand off an editable timeline to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Vasu exports FCPXML, Adobe Premiere Pro XML, OpenTimelineIO (OTIO), and CMX 3600 EDL with source timecodes, configurable clip handles (0.5s to 3s), speaker markers, and optional separate video tracks for packaged logos, bumpers, and lower thirds—ready for B-roll, music, and color grading."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search).get('hour');
+      var h = p !== null && isFinite(parseFloat(p)) ? ((parseFloat(p) % 24) + 24) % 24 : (new Date().getHours() + new Date().getMinutes() / 60);
+      if (h < 6.0 || h >= 18.75) document.documentElement.classList.add('is-dark-sunlight');
+    })();
+  </script>
+</head>
+<body>
+  <div class="vasu-stage">
+    <header class="vasu-top-bar">
+      <div class="vasu-top-left">
+        <a class="vasu-top-brand" href="/" aria-label="Vasu Home">
+          <img src="/logos/logo.png" alt="" width="34" height="34" />
+          <span>Vasu</span>
+        </a>
+        <nav class="vasu-top-nav" aria-label="Main navigation">
+          <a href="/features" aria-current="page">Features</a>
+          <a href="/why-us">Why Us</a>
+        </nav>
+      </div>
+      <a class="vasu-download-btn vasu-download-btn-sm" href="#download" aria-label="Download for Mac">
+        <span>Download for Mac</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+      </a>
+    </header>
+
+    <main class="vf-main">
+      <section class="vf-hero">
+        <h1>Cut the words. Keep the craft.</h1>
+        <p class="vf-hero-lead">A local-first video editor for Apple Silicon Macs—built for podcasts, interviews, and talks.</p>
+        <nav class="vf-toc" aria-label="Feature sections">
+          <a href="/features/read-n-cut">01 Read &amp; Cut →</a>
+          <a href="/features/package">02 Show Packaging →</a>
+          <a href="/features/export">Export &amp; Handover →</a>
+          <a href="#features-faq">FAQ</a>
+          <a href="/human-vs-ai">Human vs. AI →</a>
+        </nav>
+      </section>
+
+      <section class="vf-beat vf-beat-wide" id="features-faq">
+        <div class="vf-beat-copy" style="margin-bottom: 18px;">
+          <span class="vf-num">FAQ</span>
+          <h2>Straight answers.</h2>
+        </div>
+        <div class="vasu-paper-card vasu-faq-card">
+          <div class="vasu-faq-list">
+            <details class="vasu-faq-item" name="vasu-features-faq">
+              <summary>Can Vasu add my show logo, pre-roll, end-roll, and speaker lower thirds automatically?</summary>
+              <div class="vasu-faq-body">
+                <p>Yes. Configure your show package once per project—logo, optional show logo, pre-roll, end-roll, and one of three publication looks. Every new episode wraps itself automatically inside YouTube, Broadcast, or Reels and Shorts safe zones, with remembered Show Cast lower thirds, burned-in English and Indic captions, and a one-click Clean Master option.</p>
+              </div>
+            </details>
+            <details class="vasu-faq-item" name="vasu-features-faq">
+              <summary>Can I hand off an editable timeline to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve?</summary>
+              <div class="vasu-faq-body">
+                <p>Yes. Vasu exports FCPXML, Adobe Premiere Pro XML, OpenTimelineIO (OTIO), and CMX 3600 EDL with source timecodes, configurable clip handles (0.5s to 3s), speaker markers, and optional separate video tracks for packaged logos, bumpers, and lower thirds—ready for B-roll, music, and color grading.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <div class="vasu-download-cta-wrap" id="download">
+        <a class="vasu-download-btn" href="#download" aria-label="Download Vasu for Mac">
+          <span>Download for Mac </span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+        </a>
+        <p class="vasu-download-note">Apple Silicon Macs, macOS 14+. Your video files never leave your Mac.</p>
+      </div>
+
+      <footer class="vasu-site-footer">
+        <div class="vasu-footer-grid" aria-label="Site directory">
+          <div class="vasu-footer-col">
+            <h3>Features</h3>
+            <ul>
+              <li><a href="/features">All Features</a></li>
+              <li><a href="/features/read-n-cut">Read &amp; Cut</a></li>
+              <li><a href="/features/package">Show Packaging</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Who It's For</h3>
+            <ul>
+              <li><a href="/who">Who &amp; When Not Us</a></li>
+              <li><a href="/who/solo-creators">Solo Creators</a></li>
+              <li><a href="/who/small-teams">Small Teams</a></li>
+              <li><a href="/who/publications">Publications</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Human vs. AI</h3>
+            <ul>
+              <li><a href="/human-vs-ai">Overview</a> · <a href="/human-vs-ai#expert">Domain Expert</a></li>
+              <li><a href="/human-vs-ai#anchor">Anchor</a> · <a href="/human-vs-ai#producer">Producer</a></li>
+              <li><a href="/human-vs-ai#video-editor">Video Editor</a> · <a href="/human-vs-ai#distribution">Distribution</a></li>
+              <li><a href="/human-vs-ai#camera-technician">Camera &amp; Audio Tech</a> · <a href="/human-vs-ai#designer">Designer</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Vasu</h3>
+            <ul>
+              <li><a href="/why-us">Why Us</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="vasu-footer-meta">Built in India by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a></p>
+      </footer>
+    </main>
+  </div>
+  <script type="module" src="/src/sunlightBackground.ts"></script>
+</body>
+</html>

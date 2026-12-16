@@ -1,4 +1,44 @@
-/* Calm, Apple/Spatial-grade 3-Card Interactive Demo — harmonious with index.html */
+/* Two-step mode for /features/read-n-cut (hides Step 3 export column) */
+[data-vasu-three-box="two-step"] .tb-col:has([data-box="3"]),
+[data-vasu-three-box="two-step"] .tb-col:has([data-box="2"]) + .tb-arrow {
+  display: none;
+}
+[data-vasu-three-box="two-step"] {
+  width: min(1140px, 100%);
+  margin: 0 auto;
+}
+.rnc-fold-hero {
+  margin: clamp(44px, 7vh, 76px) auto clamp(36px, 5.5vh, 60px);
+  padding: 0 20px;
+}
+.rnc-fold-hero h1 {
+  margin: 0 0 18px;
+}
+.rnc-fold-hero .vf-hero-lead {
+  margin: 0 auto;
+  line-height: 1.65;
+}
+@media (min-width: 1020px) {
+  [data-vasu-three-box="two-step"] .tb-grid {
+    grid-template-columns: minmax(0, 1fr) 48px minmax(0, 1fr);
+    gap: 18px;
+  }
+  [data-vasu-three-box="two-step"] .tb-col-head {
+    margin-bottom: 18px;
+    line-height: 1.55;
+  }
+  [data-vasu-three-box="two-step"] .tb-box {
+    padding: 22px 26px 34px;
+  }
+  [data-vasu-three-box="two-step"] .tb-head-row {
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+  }
+  [data-vasu-three-box="two-step"] .tb-transcript {
+    line-height: 1.92;
+    gap: 16px;
+  }
+}
 
 /* 100% First-Fold Viewport Wrapper with Generous Gallery White Space */
 .vasu-first-fold-viewport {

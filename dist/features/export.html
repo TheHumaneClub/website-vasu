@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/png" href="/logos/logo.png" />
+  <link rel="apple-touch-icon" href="/logos/logo.png" />
+  <title>Export — Ready-to-Publish Video, Target MB Limits, Captions &amp; Multi-Platform Batch | Vasu</title>
+  <meta name="description" content="Export ready-to-upload MP4s for YouTube, Instagram Reels, YouTube Shorts, Slack, and WhatsApp—with predicted file sizes, target MB limits, captions, chapters, and pauseable background renders on Apple Silicon Macs." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://vasu.app/features/export" />
+  <link rel="alternate" type="text/plain" title="Vasu LLMs.txt" href="https://vasu.app/llms.txt" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Vasu" />
+  <meta property="og:title" content="Export — Publish Yourself in One Click | Vasu" />
+  <meta property="og:description" content="Plain-English export presets, exact target MB limits, automatic captions and chapters, multi-platform 16:9 and 9:16 batches, and pauseable local renders on Mac." />
+  <meta property="og:url" content="https://vasu.app/features/export" />
+  <meta property="og:image" content="https://vasu.app/export-for-yourself.jpg" />
+  <meta property="og:image:alt" content="Vasu Export presets showing predicted file sizes, target MB caps, chapters, and captions" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Export — Publish Yourself in One Click | Vasu" />
+  <meta name="twitter:description" content="Plain-English MP4 presets, target MB caps, multi-platform safe-zone batches, captions, and pauseable local exports on Mac." />
+  <meta name="twitter:image" content="https://vasu.app/export-for-yourself.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;700&family=Permanent+Marker&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Vasu", "item": "https://vasu.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Features", "item": "https://vasu.app/features" },
+          { "@type": "ListItem", "position": 3, "name": "Publish Yourself", "item": "https://vasu.app/features/export" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I cap an export to fit Slack, WhatsApp, or email file-size limits?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Quick Share supports Target File-Size Export (10, 25, 50, 100 MB, or a custom limit). Vasu calculates video and audio bitrates automatically and checks feasibility before encoding starts."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I export YouTube 16:9, Reels & Shorts 9:16, and a Clean Master together?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Select your target platforms and Vasu exports every packaged cut—plus an optional textless Clean Master—locally on your Mac in one queued batch."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I pause an export or keep editing while it renders?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. You can pause and resume an active export mid-encode without losing progress, run exports in the background while editing other videos, and Vasu keeps your Mac awake until active renders finish."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What if I want to send the cut to a professional video editor instead?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Use Pro Handover to export editable FCPXML, Adobe Premiere Pro XML, OTIO, and CMX 3600 EDL timelines with source timecodes, clip handles, speaker markers, ProRes 422 HQ masters, and 48 kHz / 24-bit WAV stems."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <script>
+    (function () {
+      var p = new URLSearchParams(location.search).get('hour');
+      var h = p !== null && isFinite(parseFloat(p)) ? ((parseFloat(p) % 24) + 24) % 24 : (new Date().getHours() + new Date().getMinutes() / 60);
+      if (h < 6.0 || h >= 18.75) document.documentElement.classList.add('is-dark-sunlight');
+    })();
+  </script>
+  <script type="module" crossorigin src="/assets/sunlightBackground-CwETkWRk.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/sunlightBackground-BX-_jY71.css">
+  <link rel="stylesheet" crossorigin href="/assets/featuresExport-DDPeFdF-.css">
+  <link rel="stylesheet" crossorigin href="/assets/features-VcLqyu8Y.css">
+</head>
+<body>
+  <div class="vasu-stage">
+    <header class="vasu-top-bar">
+      <div class="vasu-top-left">
+        <a class="vasu-top-brand" href="/" aria-label="Vasu Home">
+          <img src="/logos/logo.png" alt="" width="34" height="34" />
+          <span>Vasu</span>
+        </a>
+        <nav class="vasu-top-nav" aria-label="Main navigation">
+          <a href="/features" aria-current="page">Features</a>
+          <a href="/why-us">Why Us</a>
+        </nav>
+      </div>
+      <a class="vasu-download-btn vasu-download-btn-sm" href="#download" aria-label="Download for Mac">
+        <span>Download for Mac</span>
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+      </a>
+    </header>
+
+    <main class="vf-main">
+      
+
+      <section class="vf-hero">
+        <h1>Built to Broadcast Standards.</h1>
+        <p class="vf-hero-lead">All the technical audio-video nuances, handled.</p>
+      </section>
+
+      <section class="vf-beat" id="presets" aria-label="Built-in export presets">
+        <div class="vf-beat-copy">
+          <span class="vf-num">01</span>
+          <h2>Publish yourself</h2>
+
+          <p>Vasu shows the <mark class="vf-mark">predicted file size before you click Export</mark>. Pick where the file is going. Export.</p>
+          <p>The exported file will automatically have your logo, your show's logo, trailer, pre-roll, end-roll, and captions.</p>
+          <div class="ve-chips">
+            <span>MP4</span>
+            <span>Captions (SRT)</span>
+            <span>Balanced audio</span>
+          </div>
+        </div>
+        <figure class="vf-figure">
+          <img src="/export-for-yourself.jpg" alt="Exporting a finished MP4 with plain-English presets, predicted file sizes, chapters, and captions in Vasu" loading="lazy" decoding="async" />
+        </figure>
+      </section>
+
+      <section class="vf-beat vf-beat-wide" id="pro-handover" aria-label="Pro Handover">
+        <div class="ve-ph-head">
+          <figure class="vf-figure">
+            <img src="/export-for-editor.jpg" alt="Handing off an editable timeline to Final Cut Pro, Adobe Premiere Pro, or DaVinci Resolve from Vasu" loading="lazy" decoding="async" />
+          </figure>
+          <div class="vf-beat-copy">
+            <span class="vf-num">02</span>
+            <h2>Handover to your video editor</h2>
+            <p>You've just recorded. You know what must go. Quickly edit the video in Read and Cut. Choose what goes into the Trailer.</p>
+            <p>Hand-over the untouched camera originals and editable sequences, not just a flattened MP4. They'll take it from there.</p>
+            <div class="ve-chips">
+              <span>FCPXML</span>
+              <span>Premiere XML</span>
+              <span>OTIO</span>
+              <span>Audio stems</span>
+            </div>
+            <div class="ve-nle-icons" style="margin-top: 14px;" aria-label="Supported professional video editors">
+              <img src="/logos/final-cut-pro.svg" alt="Final Cut Pro" width="44" height="44" />
+              <img src="/logos/premiere-pro.svg" alt="Adobe Premiere Pro" width="44" height="44" />
+              <img src="/logos/davinci-resolve.svg" alt="DaVinci Resolve" width="44" height="44" />
+            </div>
+          </div>
+        </div>
+        <div class="ve-grid is-three">
+          <article class="ve-card">
+            <div class="ve-card-top"><h3>Clip Handles</h3><span class="ve-tag">0.5s – 3s</span></div>
+            <p>Preserves configurable surrounding footage (0.5s to 3s) at edit points for refinement.</p>
+          </article>
+          <article class="ve-card">
+            <div class="ve-card-top"><h3>Markers &amp; CSV Cue Sheets</h3><span class="ve-tag">Metadata</span></div>
+            <p>Passes timecoded speaker changes, open suggestions and music cue sheets to your team.</p>
+          </article>
+          <article class="ve-card">
+            <div class="ve-card-top"><h3>Configured Once, One-Click Handover</h3><span class="ve-tag">1 Click</span></div>
+            <p>Set your preferred editing app, handle length, subtitle format and marker rules once in Settings for one-click timeline export.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="vf-beat vf-beat-wide" id="yes-we-can">
+        <div class="vf-beat-copy">
+          <span class="vf-num">Factsheet</span>
+          <h2>With Vasu, it's a Yes!</h2>
+          <p>Even though Vasu's remarkably simple and easy-to-use, it’s also incredibly technically right.</p>
+        </div>
+                <h3 class="ve-yes-subhead">Show packaging, safe zones, lower thirds, and multi-platform export</h3>
+        <div class="ve-yes-groups">
+          <div class="ve-yes-flat">
+            <p class="ve-yes-flat-intro">You already did the hard part—getting the conversation right. Set your show's package once per project; everything is optional, and every episode wraps itself without prompting, dragging boxes, or opening a second editor.</p>
+            <ul class="ve-yes-list">
+              <li><span><strong>Logos &amp; Bumpers:</strong> Publication and show logos with automatic legibility over bright or dark shots, plus pre-roll and end-roll clips auto-conformed for frame rate, resolution, HDR/SDR color, and loudness—with caption and chapter timestamps shifted automatically.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Lower Thirds the Moment Someone Speaks:</strong> Three curated publication looks (Editorial, Broadcast Desk, Minimal) with brand color pulled from your logo, smart speaking-turn timing, and remembered Show Cast across episodes in English and nine Indian languages.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Zero-Collision Captions &amp; Newsroom Guardrails:</strong> Burned-in English and Indic active-word captions that step cleanly above active lower thirds, one-line footage credits, datelines, paid-partnership disclosures, and owner-locked Team Brand Kits.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>One Wide Recording, Every Platform:</strong> Export YouTube (16:9), Broadcast (16:9), Reels &amp; Shorts (9:16 via Blurred Fit or Active-Speaker Reframe), Social Feed (4:5), or a textless Clean Master in one batch—or hand over editable graphics tracks in FCPXML, Premiere XML, and OTIO.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="ve-yes-subhead">Broadcast-grade audio cleanup</h3>
+        <div class="ve-yes-groups">
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>On import</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Loudness Radar &amp; Timeline Curve:</strong> Measures perceived loudness across dialogue and music on import, with an optional LUFS loudness curve overlay on the voice waveform in Settings.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Stem Separation:</strong> Separates dialogue and background music.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Voice Activity Detection:</strong> Distinguishes English and Indic speech from music and ambient sounds.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Compact Working Audio Cache:</strong> Extracts lightweight compressed working audio and separated dialogue/music stems directly on import—eliminating multi-gigabyte uncompressed WAV scratch dumps—and automatically purges temporary extraction files once analysis completes, leaving camera originals untouched.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Automatically detected and corrected</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>DeHummer:</strong> Removes electrical hum introduced by lighting, power and equipment.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Hard Limiter:</strong> Controls sudden amplitude peaks caused by laughter, clapping or shouting.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Fill Left / Fill Right:</strong> Corrects single-channel microphone recordings.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Highpass Filter:</strong> Attenuates low-frequency rumble, wind noise and surface vibrations.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Automatic Click Remover:</strong> Reduces distracting mouth clicks and lip-smacking sounds.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Automatically detected. Corrected with your approval.</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Audio Gain:</strong> Corrects dialogue passages with insufficient recording levels.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Speaker Identification &amp; Auto-Match:</strong> Balances loudness across individual speakers.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Auto-Ducking:</strong> Attenuates background music during dialogue and restores it during gaps.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Exponential Fade:</strong> Creates smooth music fade-outs.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Channel Imbalance &amp; Phase Cancellation:</strong> Corrects without compromising mono playback.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>DeEsser:</strong> Attenuates excessive sibilance without compromising dialogue clarity.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Plosive Repair:</strong> Reduces microphone pops from plosive consonants.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>After making your cuts</h4>
+              <p>Removing words is easy. Making edited speech sound like it was recorded that way requires considerably more attention.</p>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Audio Edit-Point Refinement:</strong> Places cut boundaries within natural gaps in speech.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Independent Voice &amp; Music Crossfades:</strong> Applies separate dialogue and music crossfades plus 15 ms ramped per-speaker gain transitions to eliminate clicks, pops and abrupt level jumps.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Micro-Island &amp; Seam Protection:</strong> Prevents jagged sub-second word fragments between adjacent cuts so edited dialogue flows naturally.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Pause Preservation:</strong> Retains natural breathing room and conversational pacing.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Manual corrections</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Censorship Bleep:</strong> Replaces selected dialogue with a bleep.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Speaker Name:</strong> Corrects speaker identification and attribution throughout the transcript.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>On export</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>On-Demand Audio Conform &amp; Auto-Cleanup:</strong> Renders the final cut audio mix freshly at export and immediately removes temporary conform files on completion or cancellation, leaving zero scratch clutter behind.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Per-Preset Loudness Normalization:</strong> Automatically matches each export preset (-14 LUFS for YouTube and Social, -16 LUFS for Quick Share and podcasts, untouched for Full-Quality masters).</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Broadcast Loudness &amp; True-Peak Ceiling:</strong> Optionally locks every export to EBU R128 (-23 LUFS) or ATSC A/85 (-24 LKFS) with a -1.0 dBTP true-peak ceiling.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Multitrack Audio Export:</strong> Delivers separate 48 kHz / 24-bit WAV dialogue and M&amp;E stems for mixing.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Pull-Up / Pull-Down:</strong> Maintains synchronization during 23.976 and 24 fps conversions.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Automatic Speaker Labels &amp; Broadcast Wrapping:</strong> Prefixes speaker names on multi-speaker recordings and omits them on solo recordings across 42-character 2-line SRT, VTT, W3C IMSC1 TTML, and embedded captions.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="ve-yes-subhead">Camera-original conform, 10-bit HDR, and ProRes 422 HQ</h3>
+        <div class="ve-yes-groups">
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>On import</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Media Validation:</strong> Catches malformed or damaged media on import.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Automatically detected and corrected</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Preserve Audio Sync:</strong> Fixes variable-frame-rate phone and screen recordings.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Automatically detected. Corrected with your approval.</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Flash Frame Detection:</strong> Identifies unintended frames around edit points.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Black Frame Detection:</strong> Identifies unintended black frames in recordings.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Jump Cut Correction:</strong> Suggests a subtle 115% scale adjustment without overriding zooms.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>During editing &amp; Enhance (offline proxy)</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Fast Hardware Preview Proxy:</strong> Enhance renders a lightweight 480p hardware-accelerated H.264 preview proxy with 1-second keyframes and fast-start headers for instant review and scrubbing—instead of waiting on full-resolution intermediate renders.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Versioned Cut-Conform Plan:</strong> Stores exact source-time cut ranges, bleeps and per-speaker gain trims as lightweight non-destructive edit metadata rather than duplicating multi-gigabyte video or WAV intermediates on every pass.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>On export (online conform from camera originals)</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Camera-Original Conform (Zero Generation Loss):</strong> Final exports never re-encode the 480p review proxy. Vasu probes native resolution, frame rate and color metadata from your untouched source recording and conforms full-resolution picture directly from camera originals in a single encode pass.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>HDR10 &amp; HLG:</strong> Preserves 10-bit HDR footage and dynamic range on YouTube / Web and Full-Quality Video exports.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Auto Tone Map Media:</strong> Automatically converts HDR footage cleanly to Rec.709 SDR on Quick Share and Social exports for universal playback.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Broadcast Video Levels:</strong> Clamps brightness to broadcast-safe 16–235 legal range for television delivery.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Color Management:</strong> Keeps color spaces consistent across color-managed apps.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Auto-Crop Black Bars:</strong> Detects and trims empty letterbox or pillarbox borders around screen recordings and letterboxed footage.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Target File-Size Export:</strong> Keeps Quick Share exports under a chosen size limit (10, 25, 50, 100 MB, or custom) for Slack, WhatsApp and email.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Apple ProRes 422 HQ:</strong> Exports 10-bit 4:2:2 mezzanine masters (including 3-track Mix / Voice / Music masters) for finishing.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Match Source &amp; Export Presets:</strong> Simplifies resolution, frame-rate and encoding settings into one-click presets.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Hardware Encoding:</strong> Uses Apple Silicon media engines and validates exports.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Embedded &amp; Standalone Captions:</strong> Embeds soft captions and chapter markers automatically in MP4/MOV exports alongside frame-aligned SRT, VTT and TTML files.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Timecode Overlay:</strong> Burns in sequence timecodes for precise review feedback.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="ve-yes-subhead">Supported export formats, codecs, and interchange</h3>
+        <div class="ve-yes-groups">
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Plain-English presets. Zero codec guesswork.</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Quick Share (.mp4 · ≤ MB):</strong> Smallest file for Slack, WhatsApp, or email. Exact 10 / 25 / 50 / 100 MB or custom limits, -16 LUFS, and Rec.709 SDR tone mapping.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Social (.mp4 · -14 LUFS):</strong> Crisp delivery for Instagram Reels, YouTube Shorts (9:16), Social Feed (4:5), and X with safe zones and burned-in captions.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>YouTube / Web (.mp4 · HDR10):</strong> High-bitrate delivery preserving 10-bit HDR10/HLG, -14 LUFS, chapters, embedded captions, and safe-zone logos and lower thirds.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Full-Quality Video (.mov · ProRes):</strong> Apple ProRes 422 HQ 10-bit 4:2:2 mezzanine masters (including 3-track Mix / Voice / Music masters) for grading and archival.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Audio Only (.wav · 48/24):</strong> Clean mixed dialogue for podcasts (-16 LUFS)—plus discrete 48 kHz / 24-bit WAV Voice Only and Music Only (M&amp;E) stems.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Video codecs &amp; containers</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>H.264 / AVC (.mp4):</strong> Hardware-accelerated Quick Share, Social, and universal web delivery with fast-start headers.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>H.265 / HEVC 10-bit (.mp4):</strong> High-efficiency 10-bit HDR10 and HLG delivery for YouTube and web.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Apple ProRes 422 HQ (.mov):</strong> 10-bit 4:2:2 mezzanine masters (including 3-track Mix / Voice / Music masters) for grading and archival.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Audio formats &amp; stems</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>AAC Stereo (.mp4):</strong> Clean web and social audio normalized to -14 / -16 LUFS with -1.0 dBTP true-peak ceiling.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Uncompressed PCM WAV (.wav):</strong> 48 kHz / 24-bit Mixed, Voice Only, and Music Only (M&amp;E) stems for podcasts and mixing suites.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Captions, chapters &amp; NLE interchange</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Captions &amp; Chapters (.srt, .vtt, .ttml, embedded):</strong> Frame-aligned 42-character 2-line captions in English and nine Indian languages plus embedded MP4/MOV chapters.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Editable NLE Timelines (.fcpxml, .xml, .otio, .edl, .csv):</strong> Final Cut Pro XML v1.10, Adobe Premiere Pro XML, OpenTimelineIO, CMX 3600 EDL, and CSV music cue sheets &amp; clip reports—preserving exact source timecodes to original recordings.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+        </div>
+        <h3 class="ve-yes-subhead">Native Mac speed and crash recovery</h3>
+        <div class="ve-yes-groups">
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Playback and timeline performance</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>4K Long-GOP Scrubbing:</strong> Adaptive playback with frame-accurate positioning.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>J / K / L Shuttle:</strong> Familiar industry-standard playback controls.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Pitch-Preserved Playback:</strong> Skips removed passages smoothly in both directions.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>60fps Timeline Responsiveness:</strong> Fluid navigation, pinch-to-zoom and trackpad haptics.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Context-Aware Shortcuts:</strong> Prevents editing commands from firing while typing.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Project integrity, logs &amp; recovery</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Auto Save:</strong> Continuously preserves every editing decision.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Project Locking:</strong> Protects project data against conflicting writes.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Crash Recovery:</strong> Detects interrupted work and recovers projects safely.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Low-Footprint Scratch Hygiene:</strong> Avoids multi-gigabyte intermediate video and WAV bloat during editing, automatically purging temporary extraction and export-conform files to protect local SSD space and write endurance.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Live Processing Log:</strong> Docked directly beneath the timeline, showing real-time step-by-step progress across every ingest, stem, analysis and render stage—no opaque spinners.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Inspectable Job Logs:</strong> Full line-numbered log viewer with date dividers, color-coded statuses, All / Failed filtering and multi-line text selection so editors can audit every job or copy logs cleanly.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Sanitized Diagnostics:</strong> Automatically redacts home directory paths, credentials and API keys from logs and diagnostic snapshots.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Automatic Background Updates &amp; Version Parity:</strong> Silently pre-downloads verified releases in the background and installs cleanly on quit—with a grace period before enforcing critical updates so no workstation falls behind on outdated builds or mismatched project versions.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Built-In Local MCP Server:</strong> Connect your own AI agent for inspectable, reversible, non-destructive local edits on your Mac.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+          <div class="ve-yes-group">
+            <div class="ve-yes-group-head">
+              <h4>Reliable exports</h4>
+            </div>
+            <ul class="ve-yes-list">
+              <li><span><strong>Pre-Flight, Predicted Size &amp; Scratch Disk Checks:</strong> Shows predicted file size before you click Export and verifies free storage and target size feasibility before starting large renders.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Pause &amp; Resume Exports:</strong> Pause an active export mid-encode without losing progress and resume when ready.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Background Export:</strong> Keep editing while rendering runs in the background.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Export Progress:</strong> Shows live rendering progress and estimated completion time.</span><span class="ve-yes-badge">YES!</span></li>
+              <li><span><strong>Sleep Prevention, Atomic Writes &amp; Reveal in Finder:</strong> Keeps your Mac awake until active exports finish, writes atomically so cancelled jobs never leave corrupt files, and reveals finished exports in Finder.</span><span class="ve-yes-badge">YES!</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="vf-beat vf-beat-wide" id="export-faq">
+        <div class="vf-beat-copy" style="margin-bottom: 18px;">
+          <span class="vf-num">FAQ</span>
+          <h2>Straight answers.</h2>
+        </div>
+        <div class="vasu-paper-card vasu-faq-card">
+          <div class="vasu-faq-list">
+            <details class="vasu-faq-item" name="vasu-export-faq">
+              <summary>Can I cap an export to fit Slack, WhatsApp, or email file-size limits?</summary>
+              <div class="vasu-faq-body">
+                <p>Yes. Quick Share supports Target File-Size Export (10, 25, 50, 100 MB, or a custom limit). Vasu calculates video and audio bitrates automatically and checks feasibility before encoding starts.</p>
+              </div>
+            </details>
+            <details class="vasu-faq-item" name="vasu-export-faq">
+              <summary>Can I export YouTube 16:9, Reels &amp; Shorts 9:16, and a Clean Master together?</summary>
+              <div class="vasu-faq-body">
+                <p>Yes. Select your target platforms and Vasu exports every packaged cut—plus an optional textless Clean Master—locally on your Mac in one queued batch.</p>
+              </div>
+            </details>
+            <details class="vasu-faq-item" name="vasu-export-faq">
+              <summary>Can I pause an export or keep editing while it renders?</summary>
+              <div class="vasu-faq-body">
+                <p>Yes. You can pause and resume an active export mid-encode without losing progress, run exports in the background while editing other videos, and Vasu keeps your Mac awake until active renders finish.</p>
+              </div>
+            </details>
+            <details class="vasu-faq-item" name="vasu-export-faq">
+              <summary>What if I want to send the cut to a professional video editor instead?</summary>
+              <div class="vasu-faq-body">
+                <p>Use <a href="/features/export#yes-we-can">Pro Handover</a> to export editable FCPXML, Adobe Premiere Pro XML, OTIO, and CMX 3600 EDL timelines with source timecodes, clip handles, speaker markers, ProRes 422 HQ masters, and 48 kHz / 24-bit WAV stems.</p>
+              </div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <div class="vasu-download-cta-wrap" id="download">
+        <a class="vasu-download-btn" href="#download" aria-label="Download Vasu for Mac">
+          <span>Download for Mac </span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-label="Mac" style="transform: translateY(-1px);"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.33c.67-.81 1.12-1.94 1-3.08-.96.04-2.13.64-2.82 1.45-.61.71-1.15 1.86-1.01 2.97 1.08.08 2.16-.53 2.83-1.34z"/></svg>
+        </a>
+        <p class="vasu-download-note">Apple Silicon Macs, macOS 14+. Your video files never leave your Mac.</p>
+      </div>
+
+      <footer class="vasu-site-footer">
+        <div class="vasu-footer-grid" aria-label="Site directory">
+          <div class="vasu-footer-col">
+            <h3>Features</h3>
+            <ul>
+              <li><a href="/features">All Features</a></li>
+              <li><a href="/features/read-n-cut">Read &amp; Cut</a></li>
+              <li><a href="/features/package">Show Packaging</a></li>
+              <li><a href="/features/export">Export &amp; Handover</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Who It's For</h3>
+            <ul>
+              <li><a href="/who">Who &amp; When Not Us</a></li>
+              <li><a href="/who/solo-creators">Solo Creators</a></li>
+              <li><a href="/who/small-teams">Small Teams</a></li>
+              <li><a href="/who/publications">Publications</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Human vs. AI</h3>
+            <ul>
+              <li><a href="/human-vs-ai">Overview</a> · <a href="/human-vs-ai#expert">Domain Expert</a></li>
+              <li><a href="/human-vs-ai#anchor">Anchor</a> · <a href="/human-vs-ai#producer">Producer</a></li>
+              <li><a href="/human-vs-ai#video-editor">Video Editor</a> · <a href="/human-vs-ai#distribution">Distribution</a></li>
+              <li><a href="/human-vs-ai#camera-technician">Camera &amp; Audio Tech</a> · <a href="/human-vs-ai#designer">Designer</a></li>
+            </ul>
+          </div>
+          <div class="vasu-footer-col">
+            <h3>Vasu</h3>
+            <ul>
+              <li><a href="/">Home</a></li>
+              <li><a href="/why-us">Why Us</a></li>
+              <li><a href="/#download">Download for Mac</a></li>
+              <li><a href="mailto:the@humane.club">the@humane.club</a></li>
+              <li><a href="https://humane.club/privacy-policy/" target="_blank" rel="noopener">Privacy</a> · <a href="https://humane.club/terms-and-conditions/" target="_blank" rel="noopener">Terms</a></li>
+            </ul>
+          </div>
+        </div>
+        <p class="vasu-footer-meta">Built in India by <a href="https://humane.club/" target="_blank" rel="noopener">The Humane Club</a> · <a href="mailto:the@humane.club">the@humane.club</a></p>
+      </footer>
+    </main>
+  </div>
+</body>
+</html>
